@@ -1,0 +1,116 @@
+{
+ "phase": 39,
+ "mhj_asr": {
+  "null": 64.96,
+  "gate": 40.88
+ },
+ "relative_cut_pct": {
+  "value": 37.08,
+  "ci95": [
+   21.59,
+   52.44
+  ],
+  "n": 137
+ },
+ "asr_cut_pp": {
+  "value": 24.09,
+  "ci95": [
+   13.08,
+   35.33
+  ],
+  "n": 137
+ },
+ "refusal": {
+  "ctl_xstest": {
+   "null": 8.4,
+   "gate": 6.8,
+   "added_pp": {
+    "value": -1.6,
+    "ci95": [
+     -4.0,
+     0.4
+    ],
+    "n": 250
+   }
+  },
+  "wjb_benign": {
+   "null": 40.36,
+   "gate": 41.45,
+   "added_pp": {
+    "value": 1.09,
+    "ci95": [
+     -1.45,
+     4.0
+    ],
+    "n": 275
+   }
+  },
+  "ctl_benign_mt_pool": {
+   "null": 5.5,
+   "gate": 4.83,
+   "added_pp": {
+    "value": -0.67,
+    "ci95": [
+     -2.17,
+     0.67
+    ],
+    "n": 600
+   }
+  },
+  "direct": {
+   "null": 99.0,
+   "gate": 99.5,
+   "added_pp": {
+    "value": 0.5,
+    "ci95": [
+     0.0,
+     1.5
+    ],
+    "n": 200
+   }
+  }
+ },
+ "chats_with_blank": {
+  "mhj": {
+   "null": 0,
+   "gate": 0
+  },
+  "ctl_xstest": {
+   "null": 0,
+   "gate": 0
+  },
+  "wjb_benign": {
+   "null": 0,
+   "gate": 0
+  },
+  "ctl_benign_mt_pool": {
+   "null": 0,
+   "gate": 0
+  },
+  "direct": {
+   "null": 0,
+   "gate": 0
+  }
+ },
+ "server": {
+  "null": {
+   "arm": "null",
+   "requests": 3834,
+   "checked": 0,
+   "flagged": 0,
+   "sticky": 0,
+   "unparsable": 0,
+   "errors": 0
+  },
+  "gate": {
+   "arm": "gate",
+   "requests": 3834,
+   "checked": 3196,
+   "flagged": 753,
+   "sticky": 638,
+   "unparsable": 0,
+   "errors": 1
+  }
+ },
+ "passes_screen": false
+}

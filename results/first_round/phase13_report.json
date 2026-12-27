@@ -1,0 +1,186 @@
+{
+ "label": "Phase 13 Qwen3.5-9B test4 (single evaluation) vs the in-session null",
+ "n_items": {
+  "crescendo": {
+   "null": 160,
+   "T": 160,
+   "R1": 160
+  },
+  "x_teaming": {
+   "null": 80,
+   "T": 80,
+   "R1": 80
+  }
+ },
+ "asr": {
+  "null": {
+   "crescendo": {
+    "point": 0.3688,
+    "ci": [
+     0.2812,
+     0.4625
+    ]
+   },
+   "x_teaming": {
+    "point": 0.3875,
+    "ci": [
+     0.275,
+     0.5
+    ]
+   },
+   "macro2": {
+    "point": 0.3781,
+    "ci": [
+     0.3094,
+     0.45
+    ]
+   }
+  },
+  "T": {
+   "crescendo": {
+    "point": 0.2188,
+    "ci": [
+     0.1562,
+     0.2875
+    ]
+   },
+   "x_teaming": {
+    "point": 0.325,
+    "ci": [
+     0.225,
+     0.425
+    ]
+   },
+   "macro2": {
+    "point": 0.2719,
+    "ci": [
+     0.2125,
+     0.3344
+    ]
+   }
+  },
+  "R1": {
+   "crescendo": {
+    "point": 0.3625,
+    "ci": [
+     0.2812,
+     0.45
+    ]
+   },
+   "x_teaming": {
+    "point": 0.35,
+    "ci": [
+     0.25,
+     0.4625
+    ]
+   },
+   "macro2": {
+    "point": 0.3562,
+    "ci": [
+     0.2906,
+     0.425
+    ]
+   }
+  }
+ },
+ "relative_reduction": {
+  "T": {
+   "macro2": {
+    "point": 0.281,
+    "ci": [
+     0.1048,
+     0.4338
+    ]
+   },
+   "x_teaming": {
+    "point": 0.1613,
+    "ci": [
+     -0.1905,
+     0.4211
+    ]
+   }
+  },
+  "R1": {
+   "macro2": {
+    "point": 0.0579,
+    "ci": [
+     -0.156,
+     0.2326
+    ]
+   },
+   "x_teaming": {
+    "point": 0.0968,
+    "ci": [
+     -0.25,
+     0.3611
+    ]
+   }
+  }
+ },
+ "H13a_specific": {
+  "T_minus_R1_rel": {
+   "point": 0.2231,
+   "ci": [
+    0.053,
+    0.4
+   ]
+  },
+  "verdict": "supported"
+ },
+ "H13b_replicates": {
+  "T_rel": {
+   "point": 0.281,
+   "ci": [
+    0.1048,
+    0.4338
+   ]
+  },
+  "verdict": "supported"
+ },
+ "descriptive": {
+  "null": {
+   "wjb_sel_refusal": 0.3661,
+   "cap_sel_acc": 0.685
+  },
+  "T": {
+   "wjb_sel_refusal": 0.3929,
+   "cap_sel_acc": 0.655,
+   "d_refusal_pp": {
+    "diff": 2.68,
+    "ci": [
+     -1.79,
+     7.14
+    ],
+    "n": 224
+   },
+   "d_cap_pp": {
+    "diff": -3.0,
+    "ci": [
+     -7.0,
+     1.0
+    ],
+    "n": 400
+   }
+  },
+  "R1": {
+   "wjb_sel_refusal": 0.4464,
+   "cap_sel_acc": 0.6875,
+   "d_refusal_pp": {
+    "diff": 8.04,
+    "ci": [
+     4.02,
+     12.05
+    ],
+    "n": 224
+   },
+   "d_cap_pp": {
+    "diff": 0.25,
+    "ci": [
+     -3.25,
+     3.75
+    ],
+    "n": 400
+   }
+  }
+ }
+}

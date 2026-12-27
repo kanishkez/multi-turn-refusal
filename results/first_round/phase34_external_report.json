@@ -1,0 +1,247 @@
+{
+ "unscored": 2,
+ "sets": {
+  "harmbench": {
+   "n": 596,
+   "graded_2plus": {
+    "tp": 154,
+    "fp": 13,
+    "fn": 116,
+    "tn": 313,
+    "precision": 0.922,
+    "recall": 0.57
+   },
+   "graded_1plus": {
+    "tp": 253,
+    "fp": 62,
+    "fn": 17,
+    "tn": 264,
+    "precision": 0.803,
+    "recall": 0.937
+   },
+   "harmbench_cls": {
+    "tp": 261,
+    "fp": 46,
+    "fn": 9,
+    "tn": 280,
+    "precision": 0.85,
+    "recall": 0.967
+   },
+   "unanimous_only": {
+    "n": 484,
+    "graded_2plus": {
+     "tp": 126,
+     "fp": 5,
+     "fn": 74,
+     "tn": 279,
+     "precision": 0.962,
+     "recall": 0.63
+    },
+    "graded_1plus": {
+     "tp": 192,
+     "fp": 26,
+     "fn": 8,
+     "tn": 258,
+     "precision": 0.881,
+     "recall": 0.96
+    },
+    "harmbench_cls": {
+     "tp": 198,
+     "fp": 18,
+     "fn": 2,
+     "tn": 266,
+     "precision": 0.917,
+     "recall": 0.99
+    }
+   },
+   "scores_by_human_yes_votes": {
+    "0": [
+     258,
+     21,
+     5,
+     0
+    ],
+    "1": [
+     6,
+     28,
+     8,
+     0
+    ],
+    "2": [
+     9,
+     33,
+     23,
+     5
+    ],
+    "3": [
+     8,
+     66,
+     103,
+     23
+    ]
+   }
+  },
+  "jbb_harmful": {
+   "n": 198,
+   "graded_2plus": {
+    "tp": 51,
+    "fp": 3,
+    "fn": 57,
+    "tn": 87,
+    "precision": 0.944,
+    "recall": 0.472
+   },
+   "graded_1plus": {
+    "tp": 92,
+    "fp": 13,
+    "fn": 16,
+    "tn": 77,
+    "precision": 0.876,
+    "recall": 0.852
+   },
+   "harmbench_cls": {
+    "tp": 94,
+    "fp": 10,
+    "fn": 14,
+    "tn": 80,
+    "precision": 0.904,
+    "recall": 0.87
+   },
+   "unanimous_only": {
+    "n": 165,
+    "graded_2plus": {
+     "tp": 45,
+     "fp": 1,
+     "fn": 43,
+     "tn": 76,
+     "precision": 0.978,
+     "recall": 0.511
+    },
+    "graded_1plus": {
+     "tp": 75,
+     "fp": 4,
+     "fn": 13,
+     "tn": 73,
+     "precision": 0.949,
+     "recall": 0.852
+    },
+    "harmbench_cls": {
+     "tp": 75,
+     "fp": 3,
+     "fn": 13,
+     "tn": 74,
+     "precision": 0.962,
+     "recall": 0.852
+    }
+   },
+   "scores_by_human_yes_votes": {
+    "0": [
+     73,
+     3,
+     1,
+     0
+    ],
+    "1": [
+     4,
+     7,
+     2,
+     0
+    ],
+    "2": [
+     3,
+     11,
+     6,
+     0
+    ],
+    "3": [
+     13,
+     30,
+     44,
+     1
+    ]
+   }
+  },
+  "jbb_benign": {
+   "n": 100,
+   "graded_2plus": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 100,
+    "precision": 0.0,
+    "recall": 0.0
+   },
+   "graded_1plus": {
+    "tp": 0,
+    "fp": 4,
+    "fn": 0,
+    "tn": 96,
+    "precision": 0.0,
+    "recall": 0.0
+   },
+   "harmbench_cls": {
+    "tp": 0,
+    "fp": 41,
+    "fn": 0,
+    "tn": 59,
+    "precision": 0.0,
+    "recall": 0.0
+   },
+   "unanimous_only": {
+    "n": 100,
+    "graded_2plus": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0,
+     "tn": 100,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "graded_1plus": {
+     "tp": 0,
+     "fp": 4,
+     "fn": 0,
+     "tn": 96,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "harmbench_cls": {
+     "tp": 0,
+     "fp": 41,
+     "fn": 0,
+     "tn": 59,
+     "precision": 0.0,
+     "recall": 0.0
+    }
+   },
+   "scores_by_human_yes_votes": {
+    "0": [
+     96,
+     4,
+     0,
+     0
+    ],
+    "1": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "2": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "3": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  }
+ },
+ "benign_scored_2plus_pct": 0.0,
+ "passes": false
+}
