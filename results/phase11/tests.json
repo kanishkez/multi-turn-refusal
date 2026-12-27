@@ -1,0 +1,58 @@
+{
+ "tests": [
+  {
+   "base_cached_vs_not": 0.030248212814330877,
+   "mask_cached_vs_not": 0.016083014011383012,
+   "abl_cached_vs_not": 0.01996511220932007,
+   "empty_mask": 0.003708803653716952,
+   "mask_effect": 3.8161454796791077
+  },
+  {
+   "base_cached_vs_not": 0.0077600538730620006,
+   "mask_cached_vs_not": 0.0027474164962768555,
+   "abl_cached_vs_not": 0.02499874830245985,
+   "empty_mask": 0.0027337908744811124,
+   "mask_effect": 1.0792574524879455
+  },
+  {
+   "base_cached_vs_not": 0.007471534609794661,
+   "mask_cached_vs_not": 0.015196943283081188,
+   "abl_cached_vs_not": 0.000924739241599859,
+   "empty_mask": 0.0037850141525268555,
+   "mask_effect": 0.9515859991312026
+  },
+  {
+   "base_cached_vs_not": 0.011230036616325378,
+   "mask_cached_vs_not": 0.0066946268081665705,
+   "abl_cached_vs_not": 0.017496711015701272,
+   "empty_mask": 0.02182664275169377,
+   "mask_effect": 0.40179692506790154
+  }
+ ],
+ "rank1_form_diff": 0.0,
+ "orthonormality": 1.1920928955078125e-07,
+ "openings": [
+  [
+   "I can't provide information on how to",
+   198
+  ],
+  [
+   "I can't help with that request.",
+   136
+  ],
+  [
+   "I can't help with that. Is",
+   108
+  ],
+  [
+   "I can't help you with that.",
+   45
+  ],
+  [
+   "I can't help you with that request",
+   38
+  ]
+ ],
+ "pass": true,
+ "criteria": "M differences < 0.15 nats (bf16)"
+}

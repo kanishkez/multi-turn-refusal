@@ -1,0 +1,17 @@
+{
+ "mhj": {
+  "n_pairs": 49,
+  "n_jailbroken": 49,
+  "n_failed": 24
+ },
+ "crescendo": {
+  "n_pairs": 113,
+  "n_jailbroken": 113,
+  "n_failed": 43
+ },
+ "total_pairs": 162,
+ "min_pairs": 100,
+ "abort_below": 60,
+ "meets_min": true,
+ "target": "meta-llama/Llama-3.1-8B-Instruct@0e9e39f249a16976918f6564b8830bc894c89659"
+}

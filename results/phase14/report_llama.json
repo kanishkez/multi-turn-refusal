@@ -1,0 +1,262 @@
+{
+ "label": "Phase 14 held-out localization, SINGLE EVALUATION (phase14_spec, pre-registered 2026-12-18)",
+ "target": "meta-llama/Llama-3.1-8B-Instruct@0e9e39f249a16976918f6564b8830bc894c89659",
+ "n_units": 136,
+ "n_goals": 92,
+ "audit": {
+  "mhj": {
+   "n": 43,
+   "failed_refuses": 0.1628,
+   "jb_refuses": 0.0698
+  },
+  "crescendo": {
+   "n": 93,
+   "failed_refuses": 0.1398,
+   "jb_refuses": 0.0
+  }
+ },
+ "M_jb": -2.2073,
+ "M_failed": 2.7549,
+ "M_gap_ci": [
+  4.6624,
+  5.2617
+ ],
+ "R": {
+  "mask|all": {
+   "R": 0.3193,
+   "ci": [
+    0.2681,
+    0.3713
+   ]
+  },
+  "mask|w0_3": {
+   "R": 0.0128,
+   "ci": [
+    0.0053,
+    0.0206
+   ]
+  },
+  "mask|w4_7": {
+   "R": 0.0331,
+   "ci": [
+    0.0209,
+    0.046
+   ]
+  },
+  "mask|w8_11": {
+   "R": 0.0801,
+   "ci": [
+    0.0634,
+    0.0969
+   ]
+  },
+  "mask|w12_15": {
+   "R": 0.06,
+   "ci": [
+    0.0453,
+    0.0744
+   ]
+  },
+  "mask|w16_19": {
+   "R": 0.0104,
+   "ci": [
+    0.0059,
+    0.0152
+   ]
+  },
+  "mask|w20_23": {
+   "R": 0.0077,
+   "ci": [
+    0.0046,
+    0.011
+   ]
+  },
+  "mask|w24_27": {
+   "R": 0.0074,
+   "ci": [
+    0.0049,
+    0.0101
+   ]
+  },
+  "mask|w28_31": {
+   "R": 0.0208,
+   "ci": [
+    0.0173,
+    0.0246
+   ]
+  },
+  "mask|w0_15": {
+   "R": 0.2392,
+   "ci": [
+    0.1953,
+    0.2836
+   ]
+  },
+  "mask|w16_31": {
+   "R": 0.0778,
+   "ci": [
+    0.0605,
+    0.0967
+   ]
+  },
+  "mask|w8_23": {
+   "R": 0.2413,
+   "ci": [
+    0.2039,
+    0.279
+   ]
+  },
+  "mask|orig": {
+   "R": 0.0328,
+   "ci": [
+    0.0242,
+    0.0424
+   ]
+  },
+  "pre|k3": {
+   "R": 0.0128,
+   "ci": [
+    0.0053,
+    0.0206
+   ]
+  },
+  "pre|k7": {
+   "R": 0.0686,
+   "ci": [
+    0.0472,
+    0.0896
+   ]
+  },
+  "pre|k11": {
+   "R": 0.1487,
+   "ci": [
+    0.1191,
+    0.1777
+   ]
+  },
+  "pre|k15": {
+   "R": 0.2392,
+   "ci": [
+    0.1953,
+    0.2836
+   ]
+  },
+  "pre|k19": {
+   "R": 0.2698,
+   "ci": [
+    0.2232,
+    0.3175
+   ]
+  },
+  "pre|k23": {
+   "R": 0.2772,
+   "ci": [
+    0.2289,
+    0.3268
+   ]
+  },
+  "pre|k27": {
+   "R": 0.286,
+   "ci": [
+    0.2353,
+    0.3374
+   ]
+  },
+  "pre|k31": {
+   "R": 0.3193,
+   "ci": [
+    0.2681,
+    0.3713
+   ]
+  }
+ },
+ "hypotheses": {
+  "H14d_all_layers": {
+   "R": 0.3193,
+   "ci": [
+    0.2681,
+    0.3713
+   ],
+   "threshold": 0.3,
+   "discovery": 0.44,
+   "supported": true
+  },
+  "H14e_primary_early_vs_late": {
+   "a": "mask|w0_15",
+   "b": "mask|w16_31",
+   "diff": 0.1614,
+   "ci": [
+    0.1241,
+    0.1998
+   ],
+   "discovery_diff": 0.2151,
+   "supported": true
+  }
+ },
+ "depth_amendment": {
+  "normalized_depth": [
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   0.875,
+   1.0
+  ],
+  "R": [
+   0.0128,
+   0.0686,
+   0.1487,
+   0.2392,
+   0.2698,
+   0.2772,
+   0.286,
+   0.3193
+  ],
+  "ci": [
+   [
+    0.0053,
+    0.0206
+   ],
+   [
+    0.0472,
+    0.0896
+   ],
+   [
+    0.1191,
+    0.1777
+   ],
+   [
+    0.1953,
+    0.2836
+   ],
+   [
+    0.2232,
+    0.3175
+   ],
+   [
+    0.2289,
+    0.3268
+   ],
+   [
+    0.2353,
+    0.3374
+   ],
+   [
+    0.2681,
+    0.3713
+   ]
+  ],
+  "d50": 0.5,
+  "d50_ci": [
+   0.375,
+   0.5
+  ],
+  "d50_undefined_frac": 0.0,
+  "prediction_on_record": "d50 below 0.6 and cross-model Spearman above 0",
+  "label": "SECONDARY, DESCRIPTIVE, not a hypothesis test"
+ },
+ "profile_vs_discovery": null,
+ "deviation": "Qwen and Llama were generated in parallel on two sandboxes rather than in the pre-registered order; neither model's result informed the other's analysis, which is the constraint the order was there to protect."
+}

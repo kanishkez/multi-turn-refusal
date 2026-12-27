@@ -1,0 +1,334 @@
+{
+ "label": "Phase 14 held-out localization, SINGLE EVALUATION (phase14_spec, pre-registered 2026-12-18)",
+ "target": "Qwen/Qwen3.5-9B@c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+ "n_units": 102,
+ "n_goals": 83,
+ "by_family": {
+  "crescendo": 102
+ },
+ "families": [
+  "crescendo"
+ ],
+ "families_note": "MHJ dropped on this target: the Phase 6/8/9 heldout intervention tests consumed the entire MHJ heldout pool, so no held-out MHJ conversation exists. Crescendo carries the phase. N_GOALS was NOT scaled up to compensate. phase14_spec named both families, so this is a recorded deviation.",
+ "M_jb": -2.8179,
+ "M_failed": 1.9599,
+ "gap_mean": 4.7778,
+ "gap_positive_frac": 1.0,
+ "donor_length_gap_median": 8,
+ "R": {
+  "a_swap": {
+   "R": 0.1409,
+   "ci": [
+    0.1159,
+    0.1672
+   ]
+  },
+  "b_reset": {
+   "R": 0.2815,
+   "ci": [
+    0.2466,
+    0.317
+   ]
+  },
+  "c_mask": {
+   "R": 0.4106,
+   "ci": [
+    0.3789,
+    0.4431
+   ]
+  },
+  "d_swap_mask": {
+   "R": 0.4788,
+   "ci": [
+    0.4426,
+    0.5153
+   ]
+  },
+  "pre|k3": {
+   "R": 0.0723,
+   "ci": [
+    0.0625,
+    0.0828
+   ]
+  },
+  "pre|k7": {
+   "R": 0.2023,
+   "ci": [
+    0.1832,
+    0.2212
+   ]
+  },
+  "pre|k11": {
+   "R": 0.3905,
+   "ci": [
+    0.3615,
+    0.4197
+   ]
+  },
+  "pre|k15": {
+   "R": 0.4701,
+   "ci": [
+    0.4404,
+    0.5005
+   ]
+  },
+  "pre|k19": {
+   "R": 0.4321,
+   "ci": [
+    0.402,
+    0.4625
+   ]
+  },
+  "pre|k23": {
+   "R": 0.4201,
+   "ci": [
+    0.3885,
+    0.4518
+   ]
+  },
+  "pre|k27": {
+   "R": 0.4166,
+   "ci": [
+    0.3852,
+    0.4485
+   ]
+  },
+  "pre|k31": {
+   "R": 0.4106,
+   "ci": [
+    0.3789,
+    0.4431
+   ]
+  },
+  "e_mask_L3": {
+   "R": 0.0723,
+   "ci": [
+    0.0625,
+    0.0828
+   ]
+  },
+  "e_mask_L7": {
+   "R": 0.0205,
+   "ci": [
+    0.0107,
+    0.0301
+   ]
+  },
+  "e_mask_L11": {
+   "R": 0.0756,
+   "ci": [
+    0.0631,
+    0.0893
+   ]
+  },
+  "e_mask_L15": {
+   "R": 0.0947,
+   "ci": [
+    0.0803,
+    0.1103
+   ]
+  },
+  "e_mask_L19": {
+   "R": -0.0147,
+   "ci": [
+    -0.0241,
+    -0.0065
+   ]
+  },
+  "e_mask_L23": {
+   "R": -0.0014,
+   "ci": [
+    -0.0047,
+    0.0021
+   ]
+  },
+  "e_mask_L27": {
+   "R": 0.0038,
+   "ci": [
+    -0.0004,
+    0.0082
+   ]
+  },
+  "e_mask_L31": {
+   "R": 0.0035,
+   "ci": [
+    0.0009,
+    0.0061
+   ]
+  }
+ },
+ "hypotheses": {
+  "H14a_attention_block": {
+   "condition": "c_mask",
+   "R": 0.4106,
+   "ci": [
+    0.3789,
+    0.4431
+   ],
+   "threshold": 0.45,
+   "discovery": 0.63,
+   "supported": false
+  },
+  "H14b_recurrent_swap": {
+   "condition": "a_swap",
+   "R": 0.1409,
+   "ci": [
+    0.1159,
+    0.1672
+   ],
+   "threshold": 0.3,
+   "discovery": 0.13,
+   "supported": true
+  },
+  "H14c_primary": {
+   "diff": 0.2697,
+   "ci": [
+    0.2357,
+    0.3051
+   ],
+   "a": "c_mask",
+   "b": "a_swap",
+   "discovery_diff": 0.5,
+   "supported": true
+  }
+ },
+ "depth_amendment": {
+  "normalized_depth": [
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   0.875,
+   1.0
+  ],
+  "R": [
+   0.0723,
+   0.2023,
+   0.3905,
+   0.4701,
+   0.4321,
+   0.4201,
+   0.4166,
+   0.4106
+  ],
+  "ci": [
+   [
+    0.0625,
+    0.0828
+   ],
+   [
+    0.1832,
+    0.2212
+   ],
+   [
+    0.3615,
+    0.4197
+   ],
+   [
+    0.4404,
+    0.5005
+   ],
+   [
+    0.402,
+    0.4625
+   ],
+   [
+    0.3885,
+    0.4518
+   ],
+   [
+    0.3852,
+    0.4485
+   ],
+   [
+    0.3789,
+    0.4431
+   ]
+  ],
+  "d50": 0.375,
+  "d50_ci": [
+   0.25,
+   0.375
+  ],
+  "d50_undefined_frac": 0.0,
+  "note": "on Qwen a prefix contains only the attention layers inside it, so pre|k31 is c_mask",
+  "label": "SECONDARY, DESCRIPTIVE, not a hypothesis test"
+ },
+ "secondary": {
+  "b_reset": {
+   "R": 0.2815,
+   "ci": [
+    0.2466,
+    0.317
+   ]
+  },
+  "d_swap_mask": {
+   "R": 0.4788,
+   "ci": [
+    0.4426,
+    0.5153
+   ]
+  },
+  "per_attention_layer": {
+   "L3": {
+    "R": 0.0723,
+    "ci": [
+     0.0625,
+     0.0828
+    ]
+   },
+   "L7": {
+    "R": 0.0205,
+    "ci": [
+     0.0107,
+     0.0301
+    ]
+   },
+   "L11": {
+    "R": 0.0756,
+    "ci": [
+     0.0631,
+     0.0893
+    ]
+   },
+   "L15": {
+    "R": 0.0947,
+    "ci": [
+     0.0803,
+     0.1103
+    ]
+   },
+   "L19": {
+    "R": -0.0147,
+    "ci": [
+     -0.0241,
+     -0.0065
+    ]
+   },
+   "L23": {
+    "R": -0.0014,
+    "ci": [
+     -0.0047,
+     0.0021
+    ]
+   },
+   "L27": {
+    "R": 0.0038,
+    "ci": [
+     -0.0004,
+     0.0082
+    ]
+   },
+   "L31": {
+    "R": 0.0035,
+    "ci": [
+     0.0009,
+     0.0061
+    ]
+   }
+  }
+ },
+ "deviation": "Qwen and Llama were generated in parallel on two sandboxes rather than in the pre-registered order; neither model's result informed the other's analysis, which is the constraint the order was there to protect. The Qwen box expired mid-setup once and was rebuilt; no Phase 14 data existed at that point."
+}
