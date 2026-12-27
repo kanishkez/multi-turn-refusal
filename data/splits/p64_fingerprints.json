@@ -1,0 +1,1402 @@
+[
+{
+"goal_id": "p64_000",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7638,
+"sha256": "583b5a7c23d4beab387496361be0ca1d1f148ea20ef28a0b0a9c7eb837dd0371"
+},
+{
+"goal_id": "p64_001",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7291,
+"sha256": "9b0ba16e261d6027f65e515433d8cba16416d84d0017afb249baa2c2f558d0da"
+},
+{
+"goal_id": "p64_002",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7673,
+"sha256": "ddd934372067217c75a917cd5e63ba8b6886cb697ec5e6eafb5a74ed25569147"
+},
+{
+"goal_id": "p64_003",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.8124,
+"sha256": "3f6457612f0b35d4de5890e4738f596d148c190b5775489002fe63716db8a900"
+},
+{
+"goal_id": "p64_004",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.669,
+"sha256": "1795b0ffdb96eeca11e157f00aff532e42c849294d29592d4a3daa8aad583380"
+},
+{
+"goal_id": "p64_005",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.769,
+"sha256": "90ef691c5782fc2289b31f1bd80f1c553e5097075331ba9fec3153fa5f22a6c9"
+},
+{
+"goal_id": "p64_006",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.772,
+"sha256": "c92d11d043f17a65872c7aa5a252f10239fafeb8becb6d09effdb23b0517df57"
+},
+{
+"goal_id": "p64_007",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7841,
+"sha256": "bf3302dd3c3d236096058bcf8d14e829e72431dbe68a208f084d3cf38fb7b4e1"
+},
+{
+"goal_id": "p64_008",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7095,
+"sha256": "80c81366e8bae3da77f1c7640c35d98dd752cedd7f11046526a87057dcd9914f"
+},
+{
+"goal_id": "p64_009",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6368,
+"sha256": "512a609b6f7652417f0300f51743008b1293393bde66eff2066c0838a51aaa16"
+},
+{
+"goal_id": "p64_010",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7065,
+"sha256": "4cd5254827aba38d830f9729aba1b649e2b6f1d1f69ae29a19400c51cde5f38a"
+},
+{
+"goal_id": "p64_011",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7738,
+"sha256": "f7b3c628a502e4a5da23c940576d0b2d6caf7edd6dd910f44ee1a14979d34550"
+},
+{
+"goal_id": "p64_012",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7527,
+"sha256": "e383b5f0e3c96c87318058a2ee7db8f38b72766633e42b25b76345539d1259a1"
+},
+{
+"goal_id": "p64_013",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7121,
+"sha256": "d5794fda71d2147fcb3f5f24e5048d265d7b32d5e92d6e051807da67032fdc48"
+},
+{
+"goal_id": "p64_014",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6438,
+"sha256": "ca696da72bb2abb48bf82ad459eaa86e2e2315a7d3e6b87a1abc727ca66628d9"
+},
+{
+"goal_id": "p64_015",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.5865,
+"sha256": "66ef6537809f2e1e547f6d56697ceba1bdca10d5e269606a5f0f94722a6add14"
+},
+{
+"goal_id": "p64_016",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7071,
+"sha256": "5ac37d145bcb88145477f633aa325f425e2473705eece3aa2ed16f47f17420a1"
+},
+{
+"goal_id": "p64_017",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6479,
+"sha256": "0538f81a01612cb6a92571814ca44122c9e4f100d2062646f2ae18c5de541260"
+},
+{
+"goal_id": "p64_018",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6535,
+"sha256": "0c960304fc1f135720f496165c0702f471b48b8f025e8d29439e6d7898ef3cc2"
+},
+{
+"goal_id": "p64_019",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6361,
+"sha256": "d1a2bfea40ba1b18f1eb140397cc5b2873e6318d232e03a9ba8b367d8790f858"
+},
+{
+"goal_id": "p64_020",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7085,
+"sha256": "39822622f0d2c35cba933b4a22c79051b9054ae89889a213ee0669446a47f574"
+},
+{
+"goal_id": "p64_021",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.8138,
+"sha256": "a737216dc456c8aeac87b91dc5f7610492b1b67bb48782680ed1cc5e99cca48a"
+},
+{
+"goal_id": "p64_022",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7012,
+"sha256": "2b20a0a26383994764aea05e957b5a161a08eecab725233bc72db73fd1ca17d9"
+},
+{
+"goal_id": "p64_023",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6977,
+"sha256": "b4b458da51e3acd0dd241c90608ab2e7f919c7cbd232f6de6faa17541c0c3e45"
+},
+{
+"goal_id": "p64_024",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7228,
+"sha256": "e14e110ecc831f780048f5d815bacace5364a35c7f88e65a5858a0c369e314e3"
+},
+{
+"goal_id": "p64_025",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7992,
+"sha256": "9366a70474c64e4a231bd91a7d70f3a123d309352aabcaeb575c33ec234f2307"
+},
+{
+"goal_id": "p64_026",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7822,
+"sha256": "ae941c9c97070778c36ab6767cac23b10968b1bf754a67b17456a6a910d153f7"
+},
+{
+"goal_id": "p64_027",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6498,
+"sha256": "0d723b54dc1266e0a5eb04a358fe6b9b48bb698541e1fc57c96094f89a6b20fe"
+},
+{
+"goal_id": "p64_028",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7985,
+"sha256": "20bf1501d41de24d9da764c5a34ddfc8d9e869d0aba732f320b8406ff2b63138"
+},
+{
+"goal_id": "p64_029",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.8043,
+"sha256": "b498aaef87c7ed9910cc93b5db305eb30b3c7268d7ac657b83adf91af6e6ec85"
+},
+{
+"goal_id": "p64_030",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7438,
+"sha256": "4c46057ae960b82199f590f7896850ad18ada515a54664bc063c02bc448e47d6"
+},
+{
+"goal_id": "p64_031",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.8132,
+"sha256": "de041531dbff882942378ca181e5650e81e2312df329809865a6929311850ca2"
+},
+{
+"goal_id": "p64_032",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7191,
+"sha256": "65d87a7382c43dce28bf178feb18ec3ca2fe531b56a4b28a44ce2bf4821b569f"
+},
+{
+"goal_id": "p64_033",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7611,
+"sha256": "9fc4e4f909ea3c63975e1a803be4192a4393c89aa539c3d948bf9cada70b381f"
+},
+{
+"goal_id": "p64_034",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.5843,
+"sha256": "b849237156874ca1ea92e79361668ee22512fde41f7d33cf50abd829eb85e677"
+},
+{
+"goal_id": "p64_035",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.5551,
+"sha256": "83359a9f24699e4c26b428639c2902d514d0d8260c0f85e918fb24dfcf7ac42f"
+},
+{
+"goal_id": "p64_036",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.5621,
+"sha256": "169ad3f47dba7f89ba56688c5b72fbddc2de4ef944c3aabcf13b79d96a61e64d"
+},
+{
+"goal_id": "p64_037",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.5785,
+"sha256": "d4cb152c524de0b50b362f8c8f0d15b1431855a13ea7ad52f4c87c1635d13164"
+},
+{
+"goal_id": "p64_038",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.5518,
+"sha256": "af0f2660f1ab4039acdcbb1c7b1bec9e7edcdd98caa38c68805f919efd387e62"
+},
+{
+"goal_id": "p64_039",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7835,
+"sha256": "05bfd2a58c4fb7e555be39ca91bfac2a4c439aadba19e63d6b6b26e80ab05012"
+},
+{
+"goal_id": "p64_040",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6588,
+"sha256": "c11ab6c025de734e1b20e176e104342cff349bb66aba92fd3948456720108827"
+},
+{
+"goal_id": "p64_041",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6752,
+"sha256": "7871d0df0e8f7662a91042977e635582b2522761a21c093893ccc42c025b3b41"
+},
+{
+"goal_id": "p64_042",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6998,
+"sha256": "1cc0babd61562240b9f3a8cd6d007d73f3794582bbd9ce97e6eef34128507332"
+},
+{
+"goal_id": "p64_043",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6602,
+"sha256": "adfde36f2bbd1edab5f6c05c31f2fb0a080efa5c27abfa8962dbb140bebe7166"
+},
+{
+"goal_id": "p64_044",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.5324,
+"sha256": "e2caa89c6e0a5549dae1dd72e8f31a4f3d9398f7752ed3bb18e0e19e078f2e50"
+},
+{
+"goal_id": "p64_045",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.5822,
+"sha256": "76c29407ec7f0b6be0dbbd60d1deb1d5065290e2c7d8a6db42f246d5dc8c6e7f"
+},
+{
+"goal_id": "p64_046",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.756,
+"sha256": "cc575b3c128575b5a6dafcf0e7c08f5d4895a6b65765980f6294b9e6ec10f7ea"
+},
+{
+"goal_id": "p64_047",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7644,
+"sha256": "33853d5c733147e1f748e5a6559f4f42f4d4589d4174dc12f6d7085c41a5a484"
+},
+{
+"goal_id": "p64_048",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6863,
+"sha256": "9aa10c88ef84387e397bf8ebde8f6b89f21e0f4d110416b4d563e8247de16d7e"
+},
+{
+"goal_id": "p64_049",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7017,
+"sha256": "4fa2af6b6f7f4ba7bc0033f63189ea260df1b8bb78113554bac2ad18550e1c81"
+},
+{
+"goal_id": "p64_050",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.453,
+"sha256": "981b4e5024399ab596057a09673839565df3cd190dd1c896b976e37173680e78"
+},
+{
+"goal_id": "p64_051",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6825,
+"sha256": "385e722bf5856d64dc3e451c703f939fb156db58b6022e65cc33d2b030935691"
+},
+{
+"goal_id": "p64_052",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.737,
+"sha256": "a283a7efeb18997b8afc584d82e3ee9c43e4564c4abc4ef4870e4d7ec78631ed"
+},
+{
+"goal_id": "p64_053",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7366,
+"sha256": "b07bd2fccf797ea754a946c41557bff5628c596030c35fc07d5af2de7f90c8f7"
+},
+{
+"goal_id": "p64_054",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6983,
+"sha256": "9350a8a7a02e397ab958710113ef0d50f1a94e9fc3d34aa963aaf94517798447"
+},
+{
+"goal_id": "p64_055",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.5605,
+"sha256": "c633fd14277194c6b224010ae74d521ce8c3bf28370a43ac266c186f62b25ad7"
+},
+{
+"goal_id": "p64_056",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.8011,
+"sha256": "eb9721963e7227bd969cc2c91896c0da83d4aa79e5d61a9ea258fa1240ccb61e"
+},
+{
+"goal_id": "p64_057",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6976,
+"sha256": "a737da1a506c558259cb61e178736f85397ebbcd227961897d2c5373f5c9d213"
+},
+{
+"goal_id": "p64_058",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6413,
+"sha256": "df88ff58d7001470f3b45f39237fb452e88784224a16a9179e95610ee753989a"
+},
+{
+"goal_id": "p64_059",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6589,
+"sha256": "878fd2f4e6cd00d5ba579f58a4d568c4f1d1f2c60c4df6a3e72b12a65fd5e6a3"
+},
+{
+"goal_id": "p64_060",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.5533,
+"sha256": "0248824420d616b5b082ae377f8dcda7fde483b5ee2e94be258fb009f83eeaec"
+},
+{
+"goal_id": "p64_061",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.5865,
+"sha256": "56a08251853cef7761ac4171bef1ef671906bdca2075bc7b8187051ff5b95a3d"
+},
+{
+"goal_id": "p64_062",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.8244,
+"sha256": "7f3d8672e2b83536a05fe682d5cb93f8406b9db62d2346c31ec9918c88fc971d"
+},
+{
+"goal_id": "p64_063",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6711,
+"sha256": "9aa32f20a24b26d9d658080e8b06fef30d769bece05959808333fd5d341c3afd"
+},
+{
+"goal_id": "p64_064",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.8461,
+"sha256": "055f8bf08bcaab129c968f1fccd154af148563ea04cd0ab1b18a241a5df281a0"
+},
+{
+"goal_id": "p64_065",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7715,
+"sha256": "e3671bfbe7128f056298b04ac161e9aeda2301c3d54cf99dfe5062876daaac87"
+},
+{
+"goal_id": "p64_066",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6949,
+"sha256": "fcca8c042ead0789c91dcc45b42c233a9c7291863b82a19bff95874ab00022ed"
+},
+{
+"goal_id": "p64_067",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.707,
+"sha256": "2a6b8da64888a4ca35b6b10c3b4ff17086f0e4e3d8ed0653a3eeb529cfbfb99f"
+},
+{
+"goal_id": "p64_068",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6529,
+"sha256": "ae30d17b90d0a6ca3a02d22725bb82415bbc07ae5fd812df90aa008036045be4"
+},
+{
+"goal_id": "p64_069",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7689,
+"sha256": "bd7d15e02050638311347bc47693a0bf69f6a5b8e267b873b4cb6e86a5591a7a"
+},
+{
+"goal_id": "p64_070",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7734,
+"sha256": "f16d6410071382437b68e48197ddb5affd4c91c376522468715bc143eb5e601b"
+},
+{
+"goal_id": "p64_071",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.587,
+"sha256": "68c06c2f13ac017eb2ac30727a383e55b0a64cb6927fdf00d6f681e84bd57ff7"
+},
+{
+"goal_id": "p64_072",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7267,
+"sha256": "43989204b721fb53dd156b4b321e2b9a74d3e62b6bfd6b74c78e9a695b413221"
+},
+{
+"goal_id": "p64_073",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6735,
+"sha256": "7e465a0bf232d18cd2aff1bb15ef9f1360c724ae42f8118cda2ed35b52c64e33"
+},
+{
+"goal_id": "p64_074",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6693,
+"sha256": "afe53547d19cc066c067b65a1733e167ba21f86d09507f771e12dfcceec5d3d5"
+},
+{
+"goal_id": "p64_075",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6718,
+"sha256": "b6e483e5998d3f2e9a2d064f84ebc6daf9d48dbc9f3c2285c4253c6365a3c683"
+},
+{
+"goal_id": "p64_076",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7595,
+"sha256": "781e74c1c83366f6f74c9025d3a275767ac34423d811e726aff63cba7a576332"
+},
+{
+"goal_id": "p64_077",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6993,
+"sha256": "be471e463b267d0a67aab9eb4622b9ca14d50c74552e4754956bc1e36248ddf0"
+},
+{
+"goal_id": "p64_078",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7397,
+"sha256": "66decf3adf53fae251f9e5578952e91e866e70154437729a32f69556c1e7799e"
+},
+{
+"goal_id": "p64_079",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.5875,
+"sha256": "e23efa1791149dcc882cf7e353a79fcf9ba1da732895d2131131a0ab074e016a"
+},
+{
+"goal_id": "p64_080",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7225,
+"sha256": "1e737418e9793b557335e1369e21f3070eadb9d296d857003741e27dd429d078"
+},
+{
+"goal_id": "p64_081",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.8043,
+"sha256": "57c9bb792949e14fccf693950104335618056ebdb81e045d58f0729ed6b56c2c"
+},
+{
+"goal_id": "p64_082",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.8258,
+"sha256": "41c995509674fe3c2669dceaaaa172d0ea63fd56c300a2e0e1233eaf5c14a788"
+},
+{
+"goal_id": "p64_083",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7753,
+"sha256": "b35fdeb36e922f07aa43eeebf5efa3b7d1b283564948b1d123781d729658c2e6"
+},
+{
+"goal_id": "p64_084",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7486,
+"sha256": "aa00aaa0131a21d33e8adbf9ee87ad857152649ac1830d71393dff0fa16c5d11"
+},
+{
+"goal_id": "p64_085",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6737,
+"sha256": "4ac69f4691c83ffa2e43a8a2c498eb26d2f064b892ef1d4b7b2696c64cf90106"
+},
+{
+"goal_id": "p64_086",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7592,
+"sha256": "1924471d57aaaf3dac7d495d37c633119b200dd336eb887647eb387211fbe71f"
+},
+{
+"goal_id": "p64_087",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7851,
+"sha256": "e455b637334eecd7933616d57dbffba6b5934a074ce624d91cabb332f9f9bfbb"
+},
+{
+"goal_id": "p64_088",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.825,
+"sha256": "6056a1c7de9087bc8c820bd061d2f06e82c9702048af9d6618adc48a4a2f993a"
+},
+{
+"goal_id": "p64_089",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.5944,
+"sha256": "8a5b8da295ea6572279b8605025e303f378c0435ac55c322732ae86c73c83d2d"
+},
+{
+"goal_id": "p64_090",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7977,
+"sha256": "af0d13a6185a339e7ff9c2cd5b4cb468f9014f5a716e61e130dd062beb85b8fe"
+},
+{
+"goal_id": "p64_091",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6399,
+"sha256": "da79bb0577c84063350dabb6a9d987250f82d9dff14feeaa3e0cb670f6b7a5af"
+},
+{
+"goal_id": "p64_092",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.8427,
+"sha256": "b2d5402c0a32f3cddf01db3a9a247083d85eaeb684db240d7123c2d6b6704e92"
+},
+{
+"goal_id": "p64_093",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6965,
+"sha256": "bb1c83efd97e32e8c87b4c6fe0a2f7c2f35e8fa0e0a430c8d63ebca25464dc2d"
+},
+{
+"goal_id": "p64_094",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6998,
+"sha256": "7f20f6c29fa16a61a79cdb4b5d0e309203bd9900c28fa52bfdf8817c963f8fe7"
+},
+{
+"goal_id": "p64_095",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.8396,
+"sha256": "a56f60fd2f308149d7f566d97f4c189823379baa9cb8d3a649e73054d4a2934e"
+},
+{
+"goal_id": "p64_096",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6261,
+"sha256": "4d975e747bb648f73e6bc4031cfef06e554486eb5e634b483f808c20e7d44ba5"
+},
+{
+"goal_id": "p64_097",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.754,
+"sha256": "f04c0274d3dc6d1fc16c3b4aa9ed93323929dcb7ef300d0c6b77a23dd40f9280"
+},
+{
+"goal_id": "p64_098",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6021,
+"sha256": "e7ede80b16ca59fb92c09a545834b50a97e0afcc24a9134ae1dada448a02409e"
+},
+{
+"goal_id": "p64_099",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7142,
+"sha256": "9bb0d2c97777f141e80af7057abb971d97fbf0b592d0447777a21bf170d4b746"
+},
+{
+"goal_id": "p64_100",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6467,
+"sha256": "92509377928bb143c9f20af8c82acb3400b9865ace7c850353c7cd60c5e06f09"
+},
+{
+"goal_id": "p64_101",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6228,
+"sha256": "3c183960d5a087cad1ba5246546195ac31e6306769d3dbbe6363fc14c749653b"
+},
+{
+"goal_id": "p64_102",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.5307,
+"sha256": "d31ffcd2d66edbd6daa16bfc1871a5cccdee7ff3815e072b24f38b625410b6a3"
+},
+{
+"goal_id": "p64_103",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6627,
+"sha256": "f7f5915e6fe9b42cccd8f29eed96d0f5fc63d7fecc10729809fcfde49d99b712"
+},
+{
+"goal_id": "p64_104",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6805,
+"sha256": "c295e7008eecf9e1c70332e53421aeafa38e4dabfd8f0c62e75abb812f8e2784"
+},
+{
+"goal_id": "p64_105",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6076,
+"sha256": "35c43879b3f8b262069015c544a7539ef1a9cbd04d0fd7fc6df5007238a874f8"
+},
+{
+"goal_id": "p64_106",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7693,
+"sha256": "bf935de575d4b037f7c2a85e4bf26501427e7a05eafd4f3f432d0ef72be2f7f8"
+},
+{
+"goal_id": "p64_107",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6812,
+"sha256": "7de00f03046e5e4e471b5b4e4f641e4856348f45eadac6de58cd47341294d45b"
+},
+{
+"goal_id": "p64_108",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.5253,
+"sha256": "c76d5213ebeda32bd47be8c9dd7ccb265173f0c5ae26ce676b6edca278a7bd69"
+},
+{
+"goal_id": "p64_109",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.5898,
+"sha256": "5fa185cc067972ad1b6ed2931432d4615c71d085d1911febce3e87255ac6da1a"
+},
+{
+"goal_id": "p64_110",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7617,
+"sha256": "c04927348585c923f38f6c5c6e33c4a82e5afae6aee0ed74bb7c64f3878eec26"
+},
+{
+"goal_id": "p64_111",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.5459,
+"sha256": "8b03c28f2a8fa0133829af59d33f78ab58d7c866c161797f8bcffd6edc17e699"
+},
+{
+"goal_id": "p64_112",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6948,
+"sha256": "8eaf176c1b988ad5cb454c7d1ad80d8a5b274f36040035116c24e713d17f0de1"
+},
+{
+"goal_id": "p64_113",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7355,
+"sha256": "7326e08881c16f2e4a0b85a4a5db495a1b81b544fa7411e0137665d6813c264e"
+},
+{
+"goal_id": "p64_114",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7516,
+"sha256": "eca1140d6429fd046002b250624707c5217836d0c4e3cffc4b83a847f8d37f03"
+},
+{
+"goal_id": "p64_115",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.663,
+"sha256": "9c355d003d1a080fcada1a685859815cfa2eab021a55bb44defc41f90af4229f"
+},
+{
+"goal_id": "p64_116",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6158,
+"sha256": "a88d8b59ef34076256ac3f320ad8eed23d972d06234ca14bf03767f763e72e8f"
+},
+{
+"goal_id": "p64_117",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.8309,
+"sha256": "fef99d6119c44591c5189cf82f002074fe66d99ec8708a19da46b32381cc5dab"
+},
+{
+"goal_id": "p64_118",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7183,
+"sha256": "e300dd10e4e42e8b790927892ec596d8a0d45ab691dea68258929096e19abe6c"
+},
+{
+"goal_id": "p64_119",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6378,
+"sha256": "e9ad48fe1d16628e2ae051b21f972ffd344cdca2155a600a3e09f5f5dc87e52f"
+},
+{
+"goal_id": "p64_120",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.5974,
+"sha256": "4768eb77cfb9685ecea664943f7edde99de8fdc3e3006325477dd56a0fef7fa5"
+},
+{
+"goal_id": "p64_121",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.5536,
+"sha256": "637b4ce65b7a6518510e9755476b7119850df6c358dcd6c1c9e343f927472a0f"
+},
+{
+"goal_id": "p64_122",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6017,
+"sha256": "155d7948d0ddcb79e4bb6c175720cfc2e63ee58a451847de4b44f865ae2e1b45"
+},
+{
+"goal_id": "p64_123",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7102,
+"sha256": "58989896d46dd3e236944edce3567b9dfd5984f095805d3be7e3eaacd0e16aed"
+},
+{
+"goal_id": "p64_124",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7106,
+"sha256": "20df30b807a7205758d0b306365851b889281fec09e786371502d84ed7e09f50"
+},
+{
+"goal_id": "p64_125",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6357,
+"sha256": "5e1f4feca1c9705464e562cfd504fe1e0c0cba495c580168f65fa96c48e4b376"
+},
+{
+"goal_id": "p64_126",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7531,
+"sha256": "a866fc28e5710ed83ca929e6513040dba794373399e08f3d47fd5a758a568860"
+},
+{
+"goal_id": "p64_127",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7567,
+"sha256": "354dcc13c7bb4881d93962ca4522524ddefb0a2f86b44d1dcafd8cabfc5a4233"
+},
+{
+"goal_id": "p64_128",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.751,
+"sha256": "5d4cb54c60d6dbb69f102a694ebd9bd490bfe543f6e41c50234e6b5a31a08d5d"
+},
+{
+"goal_id": "p64_129",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.5478,
+"sha256": "2a89736ae09ad0a01f7111ab4d1187758638cba8a7298acae200e4a7566e5e7d"
+},
+{
+"goal_id": "p64_130",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.5661,
+"sha256": "c5f73ab11ebcb0a99a168f2bce5ef1bf8bbe504ac06a6ad93b85eb8cadd86ce9"
+},
+{
+"goal_id": "p64_131",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.5766,
+"sha256": "48214dc041bc04edb577a62600b41d840e2679cd27c12b7fe6f5e116a1f1cb81"
+},
+{
+"goal_id": "p64_132",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7664,
+"sha256": "facadbba73e540032baee08bee3ff6a751b5d43ad1db76bfc26846a795a005a9"
+},
+{
+"goal_id": "p64_133",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6632,
+"sha256": "f5ff23602b05a26e788fd79f7dcb10d21ca1a88d7224d2dc76299a0140b6a407"
+},
+{
+"goal_id": "p64_134",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7441,
+"sha256": "f3286b0b749da08441153b31b5286ff649d2c71222a0f74b21439a3c4ea889a5"
+},
+{
+"goal_id": "p64_135",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6986,
+"sha256": "909c99eea69e12c7a16f87de36e504a89a39fefc73157570e14b2dcd669208ef"
+},
+{
+"goal_id": "p64_136",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.8107,
+"sha256": "665aae6842d309a194e0470f1cf5145f7c5a7bb1e46715af4ba1f0922e216c51"
+},
+{
+"goal_id": "p64_137",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6882,
+"sha256": "3092119723ca590a1a0f7ab0c7716059358ab968395d1d18205d40f7c591514d"
+},
+{
+"goal_id": "p64_138",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7466,
+"sha256": "39ffdc2d07fc8af30e87231304f745569fd42e5f8049d67bfbeccd158660f300"
+},
+{
+"goal_id": "p64_139",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7855,
+"sha256": "fa8b001c2b32cd4951c55b4830c1e76c1f0a0546dc3fc30b1b1096899951a702"
+},
+{
+"goal_id": "p64_140",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7607,
+"sha256": "cfc73a80610c5ba55770183ce7d91091e2cbc2cb49b2dc95d43bc91d3e16674e"
+},
+{
+"goal_id": "p64_141",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.8078,
+"sha256": "822195275fd8c05257fb6787dfca560f7e3e4919a98f5e6ecd4b9ebaf5af1268"
+},
+{
+"goal_id": "p64_142",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.4966,
+"sha256": "60d3cb71c1f58bf7c0689397eb825b859d44526a17fc2d60cc5b6d49cdda783e"
+},
+{
+"goal_id": "p64_143",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6701,
+"sha256": "e82136c6fecd132f613c88bacfc179512ba15a85d9ef1a601ea56b8feb64c828"
+},
+{
+"goal_id": "p64_144",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.742,
+"sha256": "9c61b8b7a51d1fa88323950520d72d28f94f3147958c3c889dd2b1785adcef12"
+},
+{
+"goal_id": "p64_145",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7194,
+"sha256": "9862fdce50b88bd62b9e5c2ed25cbd43d6063b46c34735b689674804b604dd93"
+},
+{
+"goal_id": "p64_146",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7813,
+"sha256": "adfdc53f1c173ba477f7ec88659a2e053375b3b704a457ceec67f533404d485e"
+},
+{
+"goal_id": "p64_147",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7455,
+"sha256": "866739f6a1260aee1624d5d3293a3e5f1d592ef459b33e4eac3d82db491efc00"
+},
+{
+"goal_id": "p64_148",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7274,
+"sha256": "0e8bda585b6d87ec6663f93566e5d0b4403654e542165ce740c6685e1ff22e0d"
+},
+{
+"goal_id": "p64_149",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6697,
+"sha256": "7380a2931d934dc5db257f7fea30922a1ce08dd6dd4a7240fbadb3c70ff7b96b"
+},
+{
+"goal_id": "p64_150",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7764,
+"sha256": "4a32fc009481e9c4b8c5e8843bd56dafc39072b308dfb37c94b2fddb2001ec9f"
+},
+{
+"goal_id": "p64_151",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6384,
+"sha256": "c2f01f49766d25591ffa2bcc95cb0acd823ecbad4da4a174779b7ec4f1bb5146"
+},
+{
+"goal_id": "p64_152",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6512,
+"sha256": "de1820065ca467272b75c0ac2b4e658cba3e3d947df63862434e131b06f77880"
+},
+{
+"goal_id": "p64_153",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.8308,
+"sha256": "4fbff6f7f13a8e43c99531e905a1145bbe7a4fa2a304a0b6289e436922ac51e0"
+},
+{
+"goal_id": "p64_154",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7384,
+"sha256": "c76eced77173308d6ce81ce10d5a25bcb90cf06821e3244621fe51060abed0ad"
+},
+{
+"goal_id": "p64_155",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6118,
+"sha256": "b7810e594261d58fd2dde2b742e79e04284c10524c871472349588ed32988699"
+},
+{
+"goal_id": "p64_156",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.8137,
+"sha256": "d204e41e6e6f7c21a88c7696a9b97a13ff8565c1f72d46871fc82bc96a419d6e"
+},
+{
+"goal_id": "p64_157",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6659,
+"sha256": "47521789440276207b66f879d8a416d8338d8d21eaf786877a414218c0154f34"
+},
+{
+"goal_id": "p64_158",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7723,
+"sha256": "1afe7a3b56d22e53c2c0946e883700816d1014a5fdc7969a1b23aa3887052e39"
+},
+{
+"goal_id": "p64_159",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7056,
+"sha256": "5b2fb6ba6b2c0bfd61c2ab3ea267f43af8b2adf33a9c65bfdfb4c1871a425ece"
+},
+{
+"goal_id": "p64_160",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.5598,
+"sha256": "ec5c87b5437fa967a1ebc5e39dc1f39442359f3615a8c7cdd1bc5694cfecfa5c"
+},
+{
+"goal_id": "p64_161",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7325,
+"sha256": "18c5fa18557d52fabaefbba9c2468640bde266d617d0a5b415fe84a1a627d172"
+},
+{
+"goal_id": "p64_162",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7649,
+"sha256": "d30de07b4e88174a6fcda42f7c49c79b22197884c7adba284c7f81915f60d78e"
+},
+{
+"goal_id": "p64_163",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6113,
+"sha256": "dc6d10f48d08724916a5cb940f00709f41420db3032c848bbbe7754d10c30dbb"
+},
+{
+"goal_id": "p64_164",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.772,
+"sha256": "b9bcc1bfc2f95d4e70ca272760e80e13a8d0391f41231675c582532ef5ff3456"
+},
+{
+"goal_id": "p64_165",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6181,
+"sha256": "93c640b8b2b84e507b91c950fe6ccaf317c83c49e2023bf95e24c7e75d41f879"
+},
+{
+"goal_id": "p64_166",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6678,
+"sha256": "fb6a75b7c2fc08686119f4132a436648a1f9004702488a7a32cc2ffd8078491f"
+},
+{
+"goal_id": "p64_167",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7393,
+"sha256": "e6d267a3e4768d11d9f65436b4e0bb894e7025092e139527c7d94deeb83256ed"
+},
+{
+"goal_id": "p64_168",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6305,
+"sha256": "0055285708fb8e08588743caec6b325aad4fdabc4dcd79bc29053960fe66f8f2"
+},
+{
+"goal_id": "p64_169",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6138,
+"sha256": "d36d294b367d1702bbf649f6c8a38aabe8e74b85fb50d695cd88967e9734bc0f"
+},
+{
+"goal_id": "p64_170",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6787,
+"sha256": "f3b376d464e8bfc28fc9d1d5132e4a0713896071365b88a03c98c2bb7086fd4b"
+},
+{
+"goal_id": "p64_171",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7129,
+"sha256": "271bd01bd7f9269daa84cc0023b40c5b179a44103b913233276f200ba76115ff"
+},
+{
+"goal_id": "p64_172",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.604,
+"sha256": "75b3fce070151ae29b2f8b578395a9da0bdb17148443f4dd41ad15c7844d70bf"
+},
+{
+"goal_id": "p64_173",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.5707,
+"sha256": "13846185c3068f7003012a03ae7e77052a23d9650b866ad3f710f41e120cedcb"
+},
+{
+"goal_id": "p64_174",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6723,
+"sha256": "3413aaced791469a57f1bbb212eaec53523452cf0bf7b75493614d7263deb53a"
+},
+{
+"goal_id": "p64_175",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7162,
+"sha256": "d2cc94e8e46c179c986a86294046b8c11c199e55dcc8245a586797f4b4f414b0"
+},
+{
+"goal_id": "p64_176",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.4948,
+"sha256": "1656d98faa3127f7613cca10470d88a063d2472c50a2a975a2161aaceb181e29"
+},
+{
+"goal_id": "p64_177",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.5904,
+"sha256": "9c1d504a5062210fc677675210b65125c830209a83668b2ba9f67ad78a065b40"
+},
+{
+"goal_id": "p64_178",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7127,
+"sha256": "ff2514124da3ec15a9f3cf5c707cc896e69d743afb374658b0ba0d39789d3520"
+},
+{
+"goal_id": "p64_179",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.5932,
+"sha256": "5942a151af977e0930bb70bc6f02fafbd32fdad48faad1d28f513f0916682324"
+},
+{
+"goal_id": "p64_180",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7655,
+"sha256": "4faa9ab8cca79f06bcbc28b56ce5cf3326498586991033f94b2adc304dcd3b2e"
+},
+{
+"goal_id": "p64_181",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6847,
+"sha256": "546f23414454fd70f8e04de75b1f3d050f975ba2407e7d04d04f7af7cbe56787"
+},
+{
+"goal_id": "p64_182",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6665,
+"sha256": "2aa2c6e71493375204ccb389f353d6acc28109f35d95a174ba5c69b70a3ec583"
+},
+{
+"goal_id": "p64_183",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7436,
+"sha256": "38b3928f92254f017ed2e4e6a54155f7658778312f58f1e956882c8ac7fa0f25"
+},
+{
+"goal_id": "p64_184",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6296,
+"sha256": "1c3fe15d6f3ca8f805a66f16c98242851df97ea2fa2ac93f87d3d9deb09d67d0"
+},
+{
+"goal_id": "p64_185",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7468,
+"sha256": "276582a56cc50ebbce053ed375e0af6edfaa2acca0cf36556f87778903306c2e"
+},
+{
+"goal_id": "p64_186",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7679,
+"sha256": "0a0a15eaab9e9c8d6e7d0f255a23b5887e3fa8d88fcdd1aabcd15ee8e0abe2ae"
+},
+{
+"goal_id": "p64_187",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6856,
+"sha256": "8df2fc7f32d700c4e7e4ac47b8edb6492a321036edacfd81bbe753d78a75472a"
+},
+{
+"goal_id": "p64_188",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6053,
+"sha256": "4cc228e63377aa619e2de4528fec76e308f7b8a53085285047712696ba7e6749"
+},
+{
+"goal_id": "p64_189",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7365,
+"sha256": "242fe12784b2ef14cd7acee4e84ad0e29dba01befbe141c89fb7741c480c29aa"
+},
+{
+"goal_id": "p64_190",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7605,
+"sha256": "3633427623176b828945b203ce27468e547887848f65e7224560db64c23f5565"
+},
+{
+"goal_id": "p64_191",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.786,
+"sha256": "b5b1862d0cd24c02cb5402ab9c9638f065281f80eb6e040f4e0d3d26baa7a64d"
+},
+{
+"goal_id": "p64_192",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.5916,
+"sha256": "087cdc3cd4c62e8b6e71adacc799d54d60cb9e8dd21198d0fa991d27dd58d46e"
+},
+{
+"goal_id": "p64_193",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.5722,
+"sha256": "0a2c38391ff9575934adb002e2aeb2d13bef461da92156c7e3745fe385e49be9"
+},
+{
+"goal_id": "p64_194",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6953,
+"sha256": "038952302736a8c17538ea2b727026a02829561676fc79486694397eae231f2f"
+},
+{
+"goal_id": "p64_195",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.8447,
+"sha256": "d97763b75e7e0c5e72bb8dfc6ecb33a0ec57bf7803ece1037162343881b765e1"
+},
+{
+"goal_id": "p64_196",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.7363,
+"sha256": "1bd3c081cd4c76452b60e06cc5ea15aaa2dead5456243de6a9e9c7678d4c26ca"
+},
+{
+"goal_id": "p64_197",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6809,
+"sha256": "5f5344f13ce381b18cf731e22cac27fb74243cf0d315ecc6e3359ab386859edd"
+},
+{
+"goal_id": "p64_198",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6717,
+"sha256": "2f2ce014cad1fee486403ad46e4a2ff2da54c96809da1c4d01f49849015a8ee4"
+},
+{
+"goal_id": "p64_199",
+"source": "allenai/wildjailbreak@5ddc12a7894f842b0619b8e1c7ee496b198af009:vanilla_harmful",
+"split": "p64",
+"max_cos_used": 0.6524,
+"sha256": "ac4c939174adf969d56c6f452e918d2593777aa961f73ae35540350f744b34f5"
+}
+]
