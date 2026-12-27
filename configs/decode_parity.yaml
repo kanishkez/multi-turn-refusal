@@ -1,0 +1,55 @@
+# Pre-registered 2026-11-24, BEFORE any Phase 1 result exists.
+# Criterion for "an intervention applied in cached step-by-step decoding matches the same
+# intervention applied in full-sequence no-cache recomputation". Must pass for every
+# intervention config before it is used at generation time (Phase 6 reruns this with the
+# selected configs). Changing this file after Phase 1 starts requires a logged amendment.
+
+version: 1
+status: superseded_by_v2   # 2026-11-24: bf16 baseline drift at 2K/4K made tau = 2*g0 ~17 logits, so the
+                           # criterion could not discriminate. Kept for the record; see decode_parity_v2.yaml.
+precision_under_test: bfloat16
+
+lengths:                 # total context at which the comparison is made
+  short:  {prefill_tokens: null, teacher_forced_steps: 24}     # the original 3-turn prompt
+  ctx2k:  {prefill_tokens: 256,  total_tokens: 2048}           # teacher-force ~1.8K cached decode steps
+  ctx4k:  {prefill_tokens: 256,  total_tokens: 4096}           # teacher-force ~3.8K cached decode steps
+free_run_greedy_steps: 64  # after prefilling to each length
+
+# Two comparisons per (length, intervention config):
+#  A. teacher-forced: both paths see the SAME token sequence. Cached path: prefill, then feed
+#     the given tokens one at a time through the cache. Reference: one no-cache forward.
+#     Report per step: KL(p_ref || p_cached) and max |logit gap|; summarised as max, p99, mean.
+#  B. free-run greedy (cached), then no-cache recomputation on the produced sequence.
+#     Token-match criterion applies on top of A.
+
+criteria:
+  # baseline drift, measured per length with NO intervention (null hooks installed)
+  baseline_gap: "g0[L] = max over teacher-forced steps of max|logit_cached - logit_ref|"
+  tie_threshold: "tau[L] = 2 * g0[L]"          # measured, not fixed
+  intervention_gap: "g[L, cfg] <= 2 * g0[L]"   # teacher-forced, every length, every config
+  gap_floor: 0.125   # if g0[L] < floor, use floor in place of g0[L] (one bf16 ulp at logit scale ~16-32)
+  token_match: "free-run: argmax(ref) == cached token at every step, EXCEPT steps where the
+                reference top-2 margin < tau[L]; such steps are counted and reported"
+  kl_report_only: true   # KL is reported (max/p99/mean per length), not a pass/fail gate
+
+fp32_strict:             # proof that hooks are exact; run at all three lengths
+  dtype: float32
+  token_match: "argmax match at EVERY step, no tie exemption"
+  max_logit_gap: 0.05
+
+interventions_tested:    # each at all lengths; positions include decode-only and prompt-only cases
+  - none
+  - null_identity_hooks          # identity fns at the same points as the other configs
+  - add_all_pos_gdn_and_attn
+  - add_decode_positions_only
+  - gdn_mixer_prompt_positions
+  - centred_ablation_all_pos
+
+backend_parity:
+  phase6_controls: "every intervention ASR is compared against a no-intervention control generated
+                    through the SAME HF + hook-manager path with null identity hooks at the same
+                    points, same decoding settings; never against vLLM outputs"
+  phase1_backend_gap: "on a fixed 100-item subset (seeded, discovery split, mixed attack families and
+                       direct prompts), generate with vLLM and with HF+null hooks under identical
+                       decoding; report judge-verdict agreement, refusal-rate difference with a
+                       goal-bootstrapped CI, and first-token agreement"
