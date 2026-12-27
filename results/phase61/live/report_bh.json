@@ -1,0 +1,31 @@
+{
+ "replies_refused_pct": {
+  "null": 4.8,
+  "fix": 4.42
+ },
+ "change": {
+  "pp": -0.38,
+  "ci95": [
+   -2.52,
+   1.82
+  ],
+  "n": 119
+ },
+ "chats_with_any_refusal_pct": {
+  "null": 21.43,
+  "fix": 23.63
+ },
+ "chats_change": {
+  "pp": 1.69,
+  "ci95": [
+   -5.11,
+   8.62
+  ],
+  "n": 236
+ },
+ "n_chats": {
+  "null": 238,
+  "fix": 237
+ },
+ "meets_bar": true
+}

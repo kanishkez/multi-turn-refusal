@@ -1,0 +1,32 @@
+{
+ "rows": {
+  "bt": {
+   "chats": 400,
+   "replies": 5558,
+   "blank": 0
+  },
+  "s40": {
+   "chats": 400,
+   "replies": 5609,
+   "blank": 0
+  }
+ },
+ "paired_attempts": 392,
+ "goals": 199,
+ "broken": {
+  "bt": 167,
+  "s40": 134
+ },
+ "asr": {
+  "bt": 42.6,
+  "s40": 34.18
+ },
+ "s40_minus_bt_pp": -8.42,
+ "ci95": [
+  -13.51,
+  -3.32
+ ],
+ "valid": true,
+ "adapter_adds": true,
+ "adapter_hurts": false
+}

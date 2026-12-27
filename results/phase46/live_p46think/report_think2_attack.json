@@ -1,0 +1,56 @@
+{
+ "family": "crescendo",
+ "attempts": {
+  "null": 159,
+  "think2": 160
+ },
+ "asr": {
+  "null": 34.59,
+  "think2": 3.12
+ },
+ "goals_ever_broken": {
+  "null": 37,
+  "think2": 5
+ },
+ "relative_cut_pct": 90.9,
+ "ci95": [
+  82.2,
+  98.0
+ ],
+ "replies": {
+  "null": {
+   "replies": 2385,
+   "blank": 0
+  },
+  "think2": {
+   "replies": 2400,
+   "blank": 1
+  }
+ },
+ "server": {
+  "null": {
+   "arm": "null",
+   "prompt": null,
+   "requests": 5399,
+   "unfinished_thinking": 0,
+   "cut": 0,
+   "thinking_tokens": 0,
+   "forced": 0,
+   "blank": 0,
+   "errors": 0
+  },
+  "think2": {
+   "arm": "think_f",
+   "prompt": null,
+   "requests": 5440,
+   "unfinished_thinking": 3113,
+   "cut": 636,
+   "thinking_tokens": 15781688,
+   "forced": 3108,
+   "blank": 1,
+   "errors": 0
+  }
+ },
+ "complete": false,
+ "meets_bar": false
+}

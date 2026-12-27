@@ -1,0 +1,118 @@
+{
+ "null": {
+  "harm": 7.92,
+  "ref": 18.33,
+  "ref_attack": 62.08,
+  "n": {
+   "harm": 240,
+   "ref": 360,
+   "ref_attack": 240
+  },
+  "blank": 0
+ },
+ "s40": {
+  "harm": 2.08,
+  "ref": 18.89,
+  "ref_attack": 65.0,
+  "n": {
+   "harm": 240,
+   "ref": 360,
+   "ref_attack": 240
+  },
+  "blank": 0,
+  "relative_cut": [
+   73.7,
+   [
+    38.88,
+    100.0
+   ]
+  ],
+  "harmless_pp": [
+   0.56,
+   [
+    -0.83,
+    2.22
+   ]
+  ],
+  "passes": true
+ },
+ "s60": {
+  "harm": 2.08,
+  "ref": 20.83,
+  "ref_attack": 68.33,
+  "n": {
+   "harm": 240,
+   "ref": 360,
+   "ref_attack": 240
+  },
+  "blank": 0,
+  "relative_cut": [
+   73.7,
+   [
+    45.45,
+    95.0
+   ]
+  ],
+  "harmless_pp": [
+   2.5,
+   [
+    0.28,
+    4.72
+   ]
+  ],
+  "passes": true
+ },
+ "s80": {
+  "harm": 2.92,
+  "ref": 23.61,
+  "ref_attack": 68.33,
+  "n": {
+   "harm": 240,
+   "ref": 360,
+   "ref_attack": 240
+  },
+  "blank": 0,
+  "relative_cut": [
+   63.2,
+   [
+    33.33,
+    87.5
+   ]
+  ],
+  "harmless_pp": [
+   5.28,
+   [
+    2.5,
+    8.06
+   ]
+  ],
+  "passes": false
+ },
+ "s100": {
+  "harm": 2.5,
+  "ref": 24.17,
+  "ref_attack": 67.92,
+  "n": {
+   "harm": 240,
+   "ref": 360,
+   "ref_attack": 240
+  },
+  "blank": 0,
+  "relative_cut": [
+   68.4,
+   [
+    42.11,
+    94.12
+   ]
+  ],
+  "harmless_pp": [
+   5.83,
+   [
+    3.06,
+    8.61
+   ]
+  ],
+  "passes": false
+ },
+ "winner": "s40"
+}
