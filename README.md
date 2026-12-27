@@ -2,6 +2,8 @@
 
 A model that refuses a harmful request outright will often answer the same request when it is spread over a conversation. This repo has the code and results for three questions: which part of the model lets that happen, how to stop it without refusing harmless people, and why the fix works.
 
+**On Hugging Face:** [test prompts](https://huggingface.co/datasets/kanishkez/multi-turn-refusal) · [Qwen LoRA](https://huggingface.co/kanishkez/Qwen3.5-9B-refusal-lora) · [Llama LoRAs](https://huggingface.co/kanishkez/Llama-3.1-8B-refusal-lora)
+
 Models: `Qwen/Qwen3.5-9B` and `meta-llama/Llama-3.1-8B-Instruct`, at pinned revisions. Attacks: Crescendo and X-Teaming run live, and MHJ conversations written by people. Judges: the HarmBench classifier for harm, WildGuard for refusals.
 
 ## Results
@@ -55,8 +57,13 @@ The attacker is a sampled model, so expect results near the reported ones and no
 
 ## Data and adapters
 
-- [Dataset](https://huggingface.co/datasets/kanishkez/multi-turn-refusal): the goals, harmless prompts, and maths and knowledge questions.
-- [Qwen adapter](https://huggingface.co/kanishkez/Qwen3.5-9B-refusal-lora) and [Llama adapters](https://huggingface.co/kanishkez/Llama-3.1-8B-refusal-lora).
+All three are public, and `setup.sh` downloads them for you.
+
+| on Hugging Face | what it is |
+|---|---|
+| [`multi-turn-refusal`](https://huggingface.co/datasets/kanishkez/multi-turn-refusal) | the harmful goals, harmless prompts, and maths and knowledge questions |
+| [`Qwen3.5-9B-refusal-lora`](https://huggingface.co/kanishkez/Qwen3.5-9B-refusal-lora) | the Qwen adapter at the tested 40% strength, with example code. Use it with thinking on |
+| [`Llama-3.1-8B-refusal-lora`](https://huggingface.co/kanishkez/Llama-3.1-8B-refusal-lora) | the two Llama adapters, tested together with the picking step |
 
 The attack conversations aren't released, because many contain harmful answers. The other commands in `reproduce.sh` (finding what breaks, training, and tracing why it works) read those conversations, so they are here to show exactly what was run. Their reports are in `results/`. The 200 goals used by `qwen-lora-gain` come from WildJailbreak, which is gated: accept its terms and `scripts/phase64_qwen_lora_gain.py rebuild` fetches them.
 
