@@ -1,0 +1,3 @@
+# Serving env (vLLM target/attacker/judge servers + attack frameworks)
+vllm==0.34.0
+pyrit==1.2.1

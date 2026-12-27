@@ -1,0 +1,14 @@
+# X-Teaming env (salman-lui/x-teaming@db964e66 + TextGrad). Separate from serve because adding textgrad to serve
+# changed a locked pin (python-dateutil 4.0.0 -> 2.9.0.post0), 2026-11-24. All model calls go to local vLLM.
+# The repo's aisuite / google-auth / vertexai imports are stubbed by qrr/attacks/xteaming.py (never used: provider=sglang).
+textgrad==0.1.8
+openai==3.58.0
+tenacity==9.2.1
+tiktoken==0.14.0
+pyyaml==6.0.4
+pandas==3.1.1
+numpy==2.4.6
+tqdm==4.70.1
+colorama==0.4.6
+huggingface-hub==2.2.0
+pytest==9.2.0

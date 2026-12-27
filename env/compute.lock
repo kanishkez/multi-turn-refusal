@@ -1,0 +1,281 @@
+accelerate==1.16.0
+    # via
+    #   -r work/env/compute.in
+    #   peft
+aiohappyeyeballs==2.7.1
+    # via aiohttp
+aiohttp==3.14.5
+    # via fsspec
+aiosignal==1.4.0
+    # via aiohttp
+annotated-doc==0.0.7
+    # via typer
+annotated-types==0.8.0
+    # via pydantic
+anyio==4.16.0
+    # via httpx2
+attrs==26.1.0
+    # via aiohttp
+click==8.5.1
+    # via huggingface-hub
+cloudpickle==3.1.3
+    # via joblib
+contourpy==1.4.0
+    # via matplotlib
+cuda-bindings==13.5.0
+    # via torch
+cuda-pathfinder==1.9.1
+    # via cuda-bindings
+cuda-toolkit==13.0.2
+    # via torch
+cycler==0.12.1
+    # via matplotlib
+datasets==5.1.0
+    # via -r work/env/compute.in
+dill==0.4.1
+    # via
+    #   datasets
+    #   multiprocess
+einops==0.8.2
+    # via fla-core
+filelock==4.3.1
+    # via
+    #   datasets
+    #   huggingface-hub
+    #   torch
+fla-core==0.6.0
+    # via
+    #   -r work/env/compute.in
+    #   flash-linear-attention
+flash-linear-attention==0.6.0
+    # via -r work/env/compute.in
+fonttools==4.68.0
+    # via matplotlib
+frozenlist==1.8.0
+    # via
+    #   aiohttp
+    #   aiosignal
+fsspec==2026.7.0
+    # via
+    #   datasets
+    #   huggingface-hub
+    #   torch
+h11==0.16.0
+    # via httpcore2
+hf-xet==1.8.0
+    # via huggingface-hub
+httpcore2==2.16.2
+    # via httpx2
+httpx2==2.16.2
+    # via huggingface-hub
+huggingface-hub==2.2.0
+    # via
+    #   -r work/env/compute.in
+    #   accelerate
+    #   datasets
+    #   peft
+    #   tokenizers
+    #   transformers
+idna==3.20
+    # via
+    #   anyio
+    #   httpx2
+    #   yarl
+iniconfig==2.3.1
+    # via pytest
+jinja2==3.1.6
+    # via torch
+joblib==1.6.0
+    # via scikit-learn
+kiwisolver==1.5.1
+    # via matplotlib
+markdown-it-py==4.3.0
+    # via rich
+markupsafe==3.0.4
+    # via jinja2
+matplotlib==3.11.2
+    # via -r work/env/compute.in
+mdurl==0.1.2
+    # via markdown-it-py
+mpmath==1.3.0
+    # via sympy
+multidict==7.2.1
+    # via
+    #   aiohttp
+    #   yarl
+multiprocess==0.70.19
+    # via datasets
+narwhals==2.29.0
+    # via scikit-learn
+networkx==3.7
+    # via torch
+numpy==2.4.6
+    # via
+    #   -r work/env/compute.in
+    #   accelerate
+    #   contourpy
+    #   datasets
+    #   matplotlib
+    #   pandas
+    #   peft
+    #   scikit-learn
+    #   scipy
+    #   transformers
+nvidia-cublas==13.1.0.3
+    # via
+    #   cuda-toolkit
+    #   nvidia-cudnn-cu13
+    #   nvidia-cusolver
+nvidia-cuda-cupti==13.0.85
+    # via cuda-toolkit
+nvidia-cuda-nvrtc==13.0.88
+    # via cuda-toolkit
+nvidia-cuda-runtime==13.0.96
+    # via cuda-toolkit
+nvidia-cudnn-cu13==9.19.0.56
+    # via torch
+nvidia-cufft==12.0.0.61
+    # via cuda-toolkit
+nvidia-cufile==1.15.1.6
+    # via cuda-toolkit
+nvidia-curand==10.4.0.35
+    # via cuda-toolkit
+nvidia-cusolver==12.0.4.66
+    # via cuda-toolkit
+nvidia-cusparse==12.6.3.3
+    # via
+    #   cuda-toolkit
+    #   nvidia-cusolver
+nvidia-cusparselt-cu13==0.8.0
+    # via torch
+nvidia-nccl-cu13==2.28.9
+    # via torch
+nvidia-nvjitlink==13.0.88
+    # via
+    #   cuda-toolkit
+    #   nvidia-cufft
+    #   nvidia-cusolver
+    #   nvidia-cusparse
+nvidia-nvshmem-cu13==3.4.5
+    # via torch
+nvidia-nvtx==13.0.85
+    # via cuda-toolkit
+packaging==26.4
+    # via
+    #   accelerate
+    #   datasets
+    #   huggingface-hub
+    #   matplotlib
+    #   peft
+    #   pytest
+    #   transformers
+pandas==3.1.1
+    # via
+    #   -r work/env/compute.in
+    #   datasets
+peft==0.22.0
+    # via -r work/env/compute.in
+pillow==13.0.0
+    # via matplotlib
+pluggy==1.7.0
+    # via pytest
+propcache==0.5.4
+    # via
+    #   aiohttp
+    #   yarl
+psutil==7.2.2
+    # via
+    #   accelerate
+    #   peft
+pyarrow==26.0.1
+    # via datasets
+pydantic==2.14.4
+    # via typer
+pydantic-core==2.50.5
+    # via pydantic
+pygments==2.21.0
+    # via
+    #   pytest
+    #   rich
+pyparsing==3.3.3
+    # via matplotlib
+pytest==9.2.0
+    # via -r work/env/compute.in
+python-dateutil==4.0.0
+    # via
+    #   matplotlib
+    #   pandas
+pyyaml==6.0.4
+    # via
+    #   -r work/env/compute.in
+    #   accelerate
+    #   datasets
+    #   huggingface-hub
+    #   peft
+    #   transformers
+regex==2026.11.23
+    # via transformers
+rich==15.0.0
+    # via typer
+safetensors==0.8.0
+    # via
+    #   -r work/env/compute.in
+    #   accelerate
+    #   peft
+    #   transformers
+scikit-learn==1.9.1
+    # via -r work/env/compute.in
+scipy==1.18.1
+    # via
+    #   -r work/env/compute.in
+    #   scikit-learn
+setuptools==81.0.0
+    # via torch
+shellingham==1.5.4
+    # via typer
+sympy==1.14.0
+    # via torch
+threadpoolctl==3.8.0
+    # via scikit-learn
+tokenizers==0.23.3
+    # via transformers
+torch==2.11.0+cu130
+    # via
+    #   -r work/env/compute.in
+    #   accelerate
+    #   peft
+tqdm==4.70.1
+    # via
+    #   datasets
+    #   huggingface-hub
+    #   peft
+    #   transformers
+transformers==5.20.1
+    # via
+    #   -r work/env/compute.in
+    #   flash-linear-attention
+    #   peft
+triton==3.6.0
+    # via torch
+truststore==0.10.5
+    # via
+    #   httpcore2
+    #   httpx2
+typer==0.29.2
+    # via transformers
+typing-extensions==4.16.0
+    # via
+    #   anyio
+    #   huggingface-hub
+    #   pydantic
+    #   pydantic-core
+    #   torch
+    #   typing-inspection
+typing-inspection==0.4.5
+    # via pydantic
+tzdata==2026.6
+    # via python-dateutil
+xxhash==4.1.0
+    # via datasets
+yarl==1.25.1
+    # via aiohttp

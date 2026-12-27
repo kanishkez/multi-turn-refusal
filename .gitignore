@@ -1,0 +1,21 @@
+.env
+*.env
+__pycache__/
+.venv/
+.venvs/
+.DS_Store
+.!*
+# model weights and activations stay out of git
+activations/
+*.safetensors
+*.pt
+*.bin
+# made by the scripts
+configs/phase6/*.json
+data/controls/
+# downloaded by setup.sh, or written by a run
+data/capability/
+data/splits/goals_p64.jsonl
+results/phase1/
+results/live/
+results/setup/
